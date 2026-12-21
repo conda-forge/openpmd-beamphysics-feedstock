@@ -1,5 +1,5 @@
 {% set name = "openpmd-beamphysics" %}
-{% set version = "0.17.1" %}
+{% set version = "0.18.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name|replace("-", "_") }}-{{ version }}.tar.gz
-  sha256: b2e372619faab67160a45b54038f75e3b6e026869b2c650bcca10282a41303ae
+  sha256: c5eababb02df68c5a79470bf7824f6050cd964932c69c51d83e5d9f85dfc6e29
 
 build:
   noarch: python
@@ -18,7 +18,7 @@ requirements:
   host:
     - python {{ python_min }}
     - pip
-    - setuptools >=60
+    - setuptools >=77
     - setuptools-scm >=8.0
   run:
     - python >={{ python_min }}
